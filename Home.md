@@ -6,44 +6,44 @@ Welcome to the comprehensive documentation for Bumper Vehicles! This wiki contai
 
 ### 🏗️ Architecture & Design
 
-- **[Technology Stack](./technology-stack.md)** - Detailed overview of all technologies used
-- **[System Architecture](./system-architecture.md)** - Monorepo structure, app descriptions, and package organization
-- **[Database Design](./database-design.md)** - Database package, DAL layers, and integration
-- **[API Documentation](./api-documentation.md)** - Fastify backend, Swagger docs, and API layers
+- **[Technology Stack](technology-stack)** - Detailed overview of all technologies used
+- **[System Architecture](system-architecture)** - Monorepo structure, app descriptions, and package organization
+- **[Database Design](database-design)** - Database package, DAL layers, and integration
+- **[API Documentation](api-documentation)** - Fastify backend, Swagger docs, and API layers
 
 ### 🎮 Game Design
 
-- **[Game Engine](./game-engine.md)** - Physics engine, game entities, and actor system
-- **[WebSocket Communication](./websocket-communication.md)** - Real-time multiplayer with sequence diagrams
-- **[State Management](./state-management.md)** - Game state synchronization and management
-- **[Physics System](./physics-system.md)** - Collision detection, bounding boxes, and tile maps
+- **[Game Engine](game-engine)** - Physics engine, game entities, and actor system
+- **[WebSocket Communication](websocket-communication)** - Real-time multiplayer with sequence diagrams
+- **[State Management](state-management)** - Game state synchronization and management
+- **[Physics System](physics-system)** - Collision detection, bounding boxes, and tile maps
 
 ### 🎨 UI/UX Design
 
-- **[Scene Management](./scene-management.md)** - SceneManager class, routing, and transitions
-- **[Rendering System](./rendering-system.md)** - p5.js rendering, image loading, and mobile Skia
-- **[Asset Management](./asset-management.md)** - Image synchronization and Media directory
+- **[Scene Management](scene-management)** - SceneManager class, routing, and transitions
+- **[Rendering System](rendering-system)** - p5.js rendering, image loading, and mobile Skia
+- **[Asset Management](asset-management)** - Image synchronization and Media directory
 
 ### 🛠️ Development
 
-- **[Setup Guide](./setup-guide.md)** - Complete development environment setup
-- **[DevOps](./devops.md)** - CI/CD, Docker, AWS, and deployment
-- **[Development Workflow](./development-workflow.md)** - Branching strategy, linting, and best practices
+- **[Setup Guide](setup-guide)** - Complete development environment setup
+- **[DevOps](devops)** - CI/CD, Docker, AWS, and deployment
+- **[Development Workflow](development-workflow)** - Branching strategy, linting, and best practices
 
 ### 📊 Technical Documentation
 
-- **[UML Class Diagrams](./uml-diagrams.md)** - System architecture visualizations
-- **[API Reference](./api-reference.md)** - Complete API endpoint documentation
+- **[UML Class Diagrams](uml-diagrams)** - System architecture visualizations
+- **[API Reference](api-reference)** - Complete API endpoint documentation
 
 ## 🚀 Quick Navigation
 
-| Topic               | Description                             | Link                                                    |
-| ------------------- | --------------------------------------- | ------------------------------------------------------- |
-| **Getting Started** | Complete setup guide for new developers | [Setup Guide](./setup-guide.md)                         |
-| **Architecture**    | Understanding the monorepo structure    | [System Architecture](./system-architecture.md)         |
-| **Game Logic**      | How the game engine works               | [Game Engine](./game-engine.md)                         |
-| **Multiplayer**     | WebSocket communication and state sync  | [WebSocket Communication](./websocket-communication.md) |
-| **UI System**       | Scene management and rendering          | [Scene Management](./scene-management.md)               |
+| Topic               | Description                             | Link                                               |
+| ------------------- | --------------------------------------- | -------------------------------------------------- |
+| **Getting Started** | Complete setup guide for new developers | [Setup Guide](setup-guide)                         |
+| **Architecture**    | Understanding the monorepo structure    | [System Architecture](system-architecture)         |
+| **Game Logic**      | How the game engine works               | [Game Engine](game-engine)                         |
+| **Multiplayer**     | WebSocket communication and state sync  | [WebSocket Communication](websocket-communication) |
+| **UI System**       | Scene management and rendering          | [Scene Management](scene-management)               |
 
 ## 📝 Contributing to Documentation
 
