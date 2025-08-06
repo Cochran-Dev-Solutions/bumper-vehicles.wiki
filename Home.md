@@ -41,4 +41,4 @@ Welcome to the comprehensive documentation for Bumper Vehicles! This wiki contai
 
 ---
 
-_Last updated: [Current Date]_
+_Last updated: 8/6/2025_
