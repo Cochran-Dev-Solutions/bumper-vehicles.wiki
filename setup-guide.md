@@ -63,7 +63,7 @@ This comprehensive guide will walk you through setting up the Bumper Vehicles de
   - Install recommended extensions:
     - ESLint
     - Prettier
-    - JavaScript and TypeScript
+    - JavaScript
     - React Developer Tools
 
 ## 🚀 Installation Steps
